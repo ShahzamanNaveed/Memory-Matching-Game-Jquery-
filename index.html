@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Memory Match</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=Outfit:wght@500;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>Memory <span>Match</span></h1>
+    <p class="subtitle">Flip & Find Matching Pairs</p>
+  </header>
+
+  <div class="stats-bar">
+    <div class="stat">
+      <span class="stat-label">Moves</span>
+      <span class="stat-value" id="moves">0</span>
+    </div>
+    <div class="stat-sep"></div>
+    <div class="stat">
+      <span class="stat-label">Pairs</span>
+      <span class="stat-value" id="pairs">0</span>
+    </div>
+    <div class="stat-sep"></div>
+    <div class="stat">
+      <span class="stat-label">Time</span>
+      <span class="stat-value" id="timer">0s</span>
+    </div>
+  </div>
+
+  <div id="grid"></div>
+
+  <div class="controls">
+    <select id="difficulty">
+      <option value="8">Easy (4x4)</option>
+      <option value="10">Medium (5x4)</option>
+      <option value="12">Hard (6x4)</option>
+    </select>
+    <button id="btn-restart">↺ Restart</button>
+  </div>
+
+  <div id="win-overlay">
+    <div class="win-box">
+      <div class="win-title">🎉 You Won!</div>
+      <div class="win-stats" id="win-stats"></div>
+      <button id="btn-play-again">Play Again</button>
+    </div>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
